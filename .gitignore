@@ -1,0 +1,37 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+
+# Editor dirs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files (keep local only)
+.env
+.env.local
+
+# Python test cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# Local Uvicorn/ASGI server reload files
+reload/
